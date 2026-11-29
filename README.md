@@ -1,4 +1,4 @@
-# **PMW3360**
+# **PMW3360(Reex トラックボールユニット)**
 
 ## Open Json files with EasyEDA.
 ### ・SCH_PMW3360_Sensor Board.json
